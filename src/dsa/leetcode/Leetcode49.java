@@ -1,4 +1,4 @@
-package dsa.interview;
+package dsa.leetcode;
 
 import java.util.*;
 

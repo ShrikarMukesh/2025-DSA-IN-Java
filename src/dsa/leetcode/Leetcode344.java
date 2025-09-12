@@ -1,6 +1,4 @@
-package dsa.interview;
-
-import java.util.Arrays;
+package dsa.leetcode;
 
 /*
 Write a function that reverses a string. The input string is given as an array of characters s.

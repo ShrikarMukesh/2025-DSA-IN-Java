@@ -1,4 +1,4 @@
-package dsa.interview;
+package dsa.leetcode;
 
 public class Leetcode121 {
     public static void main(String[] args) {

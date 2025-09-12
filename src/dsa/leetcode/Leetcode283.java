@@ -1,4 +1,4 @@
-package dsa.interview;
+package dsa.leetcode;
 /*
 https://leetcode.com/problems/move-zeroes/
  */
